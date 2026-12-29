@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "shipthatcode-build-graph-db-rust"
+name = "prog"
 version = "0.1.0"
